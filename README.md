@@ -573,6 +573,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** public beta.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[ProbPing](https://probping.com/)**: Read-only price-move, whale-fill, and cross-venue spread monitoring for Polymarket and Kalshi via web, Telegram, Discord, and email, with a live $5k+ Polymarket whale tape and fee calculator.
+  Non-custodial and informational only: never connects a wallet, holds keys, or places trades.
+  - **Best for:** monitoring $5k+ Polymarket whale fills, rapid moves, and fee-adjusted spreads with verbatim rule diffs.
+  - **Team:** [EPWH LLC](https://probping.com/about/) (Rhode Island, USA).
+  - **Pricing:** free tier (3 alerts + Discord bot); Pro/Sharp from $13.30/mo ([pricing](https://probping.com/pricing/)).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
